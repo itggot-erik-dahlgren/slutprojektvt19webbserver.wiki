@@ -28,3 +28,14 @@ Jag hade problem med designa hur layouten och koden för webbshopen ska se ut.
 
 Vad ska du göra nästa gång?
 Jag ska börja med själva webshoppen. Jag vill ha en inkasso funktion. En "lägg upp vara" funktion. Jag vill ha en "plus" och "minus" i kvantitet beställda varor funktion.
+
+2019-04-11
+
+Vad har jag gjort?
+Hjälpt Dennis. Jag har börjat på webshop delen av sidan. Jag har lagt upp plus och minus bilder, de ska lägga till och ta bort produkten till en inkasso funktion. Jag har designat min sida med lite css.
+
+Vilka problem?
+Bara små problem. T.ex. img src istället för img href, och att css inte var länkat till min sida. 
+
+Vad ska du göra nästa gång?
+Göra en map loop som ska gå igenom min databas och lägga upp priser, bilder och id på annonser. Jag ska också göra en databas för dessa annonser. Om jag har tid så ska jag göra en funktion för att skapa en annons på sidan, på något sätt lägga upp bilder in i databasen och sidan.
