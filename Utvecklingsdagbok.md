@@ -61,3 +61,4 @@ Fick inte bara användaren som lägger upp en post kan deleta den att fungera.
 
 Vad ska du göra nästa gång?
 Vill göra så bara användaren som lägger upp en post kan deleta den.
+Sekvens diagram, ER diagram.
