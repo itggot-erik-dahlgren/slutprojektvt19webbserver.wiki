@@ -50,3 +50,14 @@ Inga
 
 Vad ska du göra nästa gång?
 Något
+
+2019-05-02
+
+Vad har jag gjort?
+Jag har gjort en delete funktion för posts. Jag visar nu titeln utav posten. Jag har strukturerat lite css. Jag har försökt att göra så bara användaren som lägger upp en post kan deleta den.
+
+Vilka problem?
+Fick inte bara användaren som lägger upp en post kan deleta den att fungera.
+
+Vad ska du göra nästa gång?
+Vill göra så bara användaren som lägger upp en post kan deleta den.
