@@ -1,11 +1,3 @@
-2019-xx-xx
-
-Vad har jag gjort? 
-
-Vilka problem?
-
-Vad ska du göra nästa gång?
-
 2019-03-28
 
 Vad har jag gjort? 
@@ -62,3 +54,28 @@ Fick inte bara användaren som lägger upp en post kan deleta den att fungera.
 Vad ska du göra nästa gång?
 Vill göra så bara användaren som lägger upp en post kan deleta den.
 Sekvens diagram, ER diagram.
+
+2019-05-03
+
+Vad har jag gjort? 
+Gjort så bara användaren som lägger upp en post kan deleta den.
+Sekvens diagram, ER diagram.
+Gjort klart projektet.
+
+Vilka problem?
+Jag hade problem med att jämföra vem som var inloggad med vem som hade lagt upp en post.
+Det var inget problem att lista ut vem som lade upp posten, men jämförningen med den inloggade idn var svårare.
+Programmet jämförde en string "1" med 1, detta gjorde så villkoret aldrig skulle stämma. 
+Jag jämförde dessutom vem som hade lagt upp posten med vem som hade lagt upp posten, vilket skapade ett villkor som alltid skulle vara sann.
+
+Jag löste problemet genom byebug och sätta .to_i på vem som lade upp posten.
+
+Vad ska du göra nästa gång?
+Är klar.
+
+Förbättringar:
+Faktiskt kunna mata in en discription, just nu har sql databasen bara en tabell vid namn discription som inte kan fyllas genom vanlig användning av sidan.
+
+Mer visuell feedback i form av sessions kanske. Om ett fel uppstår ska det visas ett felmedelande som medelar till användaren vad som nyss hände.
+
+Mer funktioner i framtiden, såsom en kasso funktion.
