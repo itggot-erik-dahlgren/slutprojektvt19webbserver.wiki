@@ -79,3 +79,14 @@ Faktiskt kunna mata in en discription, just nu har sql databasen bara en tabell 
 Mer visuell feedback i form av sessions kanske. Om ett fel uppstår ska det visas ett felmedelande som medelar till användaren vad som nyss hände.
 
 Mer funktioner i framtiden, såsom en kasso funktion.
+
+2019-05-09
+
+Vad har jag gjort? 
+Dokumentation.
+
+Vilka problem?
+Inga
+
+Vad ska du göra nästa gång?
+Fortsätta dokumentationen på model sidan med alla funktioner.
